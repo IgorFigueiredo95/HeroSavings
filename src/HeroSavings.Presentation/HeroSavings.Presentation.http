@@ -1,0 +1,21 @@
+@HeroSavings.Presentation_HostAddress = http://localhost:5049
+
+POST {{HeroSavings.Presentation_HostAddress}}/api/v1/movement-types
+Content-Type: application/json
+
+{
+  "name": "Salary",
+  "direction": "Income"
+}
+
+###
+
+GET {{HeroSavings.Presentation_HostAddress}}/api/v1/movement-types
+Accept: application/json
+
+###
+
+GET {{HeroSavings.Presentation_HostAddress}}/api/v1/transactions?page=1&pageSize=50
+Accept: application/json
+
+###

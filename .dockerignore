@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+.git/
+.vs/
+.vscode/
+TestResults/
+README.md
+PLAN.md
+IDEA.md
+AGENTS.md
